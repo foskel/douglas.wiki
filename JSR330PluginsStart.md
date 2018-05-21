@@ -64,4 +64,4 @@ pluginManager.load(directory);
 
 If we compile `MyPlugin` and put it inside `plugins` at the moment of running the code above, it should print *MyPlugin loaded.* to the console, meaning that it succeeded loading.
 
-Finally, to unload all the plugins we can simply do `pluginManager.unload();`.
+Finally, to unload all the plugins we can simply run `pluginManager.unload();`.
