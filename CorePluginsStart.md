@@ -15,7 +15,7 @@ In Douglas, we load extensions through JAR files. All the information about them
 </plugin>
 ```
 
-To create a functional extension, you also need `myorganization.myplugin.MyPluginClass` to implement the plugin model file, `Plugin`
+To create a functional extension, you also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
 
 ```java
 package my.organization.myplugin;
