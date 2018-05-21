@@ -4,10 +4,10 @@ In Douglas, we load extensions through JAR files. All the information about them
 ```xml
 <plugin>
     <main>MyPluginClass</main>
-    <packageId>my.organization.myplugin</packageId>
+    <packageId>myorganization.myplugin</packageId>
 
     <descriptor>
-        <groupId>my.organization</groupId>
+        <groupId>myorganization</groupId>
         <artifactId>myplugin</artifactId>
         <version>0.1.0-SNAPSHOT</version>
         <name>MyPlugin</name>
@@ -15,7 +15,7 @@ In Douglas, we load extensions through JAR files. All the information about them
 </plugin>
 ```
 
-To create a functional extension, you also need `my.organization.myplugin.MyPluginClass` to implement the plugin model file, `Plugin`
+To create a functional extension, you also need `myorganization.myplugin.MyPluginClass` to implement the plugin model file, `Plugin`
 
 ```java
 package my.organization.myplugin;
