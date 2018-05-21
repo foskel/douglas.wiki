@@ -1,1 +1,1 @@
-Welcome to the douglas wiki! Use the sidebar on the right. Start by choosing your Douglas implementation and looking at the `Getting Started` page for it.
+Welcome to the Douglas wiki! Use the sidebar on the right. Start by choosing your Douglas implementation and looking at the `Getting Started` page for it.
