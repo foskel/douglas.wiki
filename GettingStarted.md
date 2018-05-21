@@ -1,2 +1,0 @@
-# Getting Started
-In Douglas, we load extensions through JAR files. All the information about them is located inside a *manifest* file, which regularly is located in `META-INF/plugin.xml`. The manifest contains 
