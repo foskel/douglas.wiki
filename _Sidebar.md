@@ -13,8 +13,5 @@
       * [Getting Started](https://github.com/foskel/douglas/wiki/ModulesStart)
       * [Dependencies](https://github.com/foskel/douglas/wiki/ModuleDependencies)
       * [I/O](https://github.com/foskel/douglas/wiki/ModuleIO)
-* Integration
-   * [JSR-330](https://github.com/foskel/douglas/wiki/DependencyInjectionIntegration) 
-   * [Guice](https://github.com/foskel/douglas/wiki/GuiceIntegration)
-   * [Dagger](https://github.com/foskel/douglas/wiki/DaggerIntegration)
+* [Integration](https://github.com/foskel/douglas/wiki/Integration)
       
