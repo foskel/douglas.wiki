@@ -21,7 +21,7 @@ public final class MyPlugin extends AbstractPlugin {
     @Override
     public void load() {
         dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", "0.1.0");
-        //you can also leave version null or use "<latest>" for retrieving the most up-to-date MyPluginDependency
+        // You can also leave version null or use "<latest>" for retrieving the most up-to-date MyPluginDependency
         dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", "<latest>");
         dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", null);
     }
