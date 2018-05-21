@@ -1,1 +1,1 @@
-[[link]]
+* [Home](https://github.com/foskel/douglas/wiki)
