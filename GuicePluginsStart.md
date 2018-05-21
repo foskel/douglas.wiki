@@ -45,7 +45,17 @@ public final class MyPluginClass extends AbstractPlugin  {
 That's it! Now we know `MyPlugin` is functional, and is ready to be loaded. We'll load them using a `PluginManager`, where we also can unregister and find plugins. You can get one by `@Inject`ing it:
 
 ```java
-PluginManager pluginManager = Douglas.newPluginManager();
+import com.github.foskel.douglas.plugin.PluginManager;
+import javax.inject.Inject;
+
+public class PluginLoadingEnvironment {
+    private final PluginManager pluginManager;
+
+    @Inject
+    public PluginLoadingEnvironment(PluginManager pluginManager) {
+        this.pluginManager = pluginManager;
+    }
+}
 ```
 
 You will have to specify a directory in where the plugin JAR files will be, we will be using `plugins` as one:
