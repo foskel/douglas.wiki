@@ -1,4 +1,4 @@
-* User Guide
+* User's Guide
    * [douglas-core](https://github.com/foskel/douglas/tree/master/douglas-core)
       * [Getting Started](https://github.com/foskel/douglas/wiki/CorePluginsStart)
    * [douglas-inject](https://github.com/foskel/douglas/tree/master/douglas-inject)
