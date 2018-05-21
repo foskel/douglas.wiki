@@ -56,7 +56,7 @@ public class PluginLoadingEnvironment {
 
 You will have to specify a directory in where the plugin JAR files will be, we will be using `plugins` as one:
 
-```
+```java
 Path directory = Paths.get("plugins");
 
 pluginManager.load(directory);
