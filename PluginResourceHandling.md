@@ -21,7 +21,7 @@ public final class MyPlugin extends AbstractPlugin {
     private URLContainer resourceWrappedToURLContainer;
 
     @Resource(value = "test.txt", converter = "wrapInputStream")
-    private URLContainer resourceWrappedToInputStreamContainer;
+    private InputStream resourceWrappedToInputStreamContainer;
 
     @Override
     public void load() {
