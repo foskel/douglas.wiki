@@ -1,5 +1,5 @@
 # Plugin Dependencies
-To declare a dependency, you must add it to the manifest file of a plugin
+To declare a dependency, you must add it to the plugin's manifest
 
 ```xml
     <dependencies>
