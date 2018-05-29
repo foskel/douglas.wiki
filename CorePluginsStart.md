@@ -3,8 +3,7 @@ In Douglas, we load extensions through JAR files. All the information about them
 
 ```xml
 <plugin>
-    <main>MyPluginClass</main>
-    <packageId>myorganization.myplugin</packageId>
+    <main>myorganization.myplugin.MyPluginClass</main>
 
     <descriptor>
         <groupId>myorganization</groupId>
