@@ -12,7 +12,7 @@ To declare a dependency, you must add it to the plugin's manifest
     </dependencies>
 ```
 
-If you want to retrieve the main class' instance of a dependency, you can do it from your main class. For example, if you want to get `MyPluginDependency`:
+You can retrieve an instance of a dependency's main class by using your plugin's `DependencySystem`. For example, if you want to get `MyPluginDependency`:
 
 ```java
 public final class MyPlugin extends AbstractPlugin {
