@@ -35,7 +35,7 @@ public final class MyPluginClass extends AbstractPlugin  {
 }
 ```
 
-That's it! Now we know `MyPlugin` is functional, and is ready to be loaded. We'll load them using a `PluginManager`, where we also can unregister and find plugins. You should get one using your dependency-injection API, for example:
+That's it! Now we know `MyPlugin` is fully functional. You can load your plugins using a `PluginManager`, where we also can unregister and find plugins. You should get one using your dependency-injection API, for example:
 
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
