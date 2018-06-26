@@ -1,1 +1,1 @@
-To create a module, you only need a class implementing the `Module` interface or extending `AbstractModule`.
+To create a module, you only need a class implementing the `Module` interface or extending the `AbstractModule` class.
