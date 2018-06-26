@@ -1,5 +1,5 @@
 # Getting Started
-In Douglas, we load extensions through JAR files. All the information about them is located inside a *manifest* file, which regularly is inside `META-INF/plugin.xml`. The manifest contains essential information, like the main class location, and descriptor information, such as it's `groupId` or `artifactId`. It should look like this:
+In Douglas, we load extensions through JAR files. All the information about them is located inside a *manifest* file, which regularly is inside `META-INF/plugin.xml`. The manifest contains essential information, like the main class location, and descriptor information. It should look like this:
 
 ```xml
 <plugin>
@@ -35,7 +35,7 @@ public final class MyPluginClass extends AbstractPlugin  {
 }
 ```
 
-That's it! Now we know `MyPlugin` is fully functional. You can load your plugins using a `PluginManager`, where we also can unregister and find plugins. You should get one using your dependency-injection API, for example:
+That's it! Now `MyPlugin` is fully functional. You can load your plugins using a `PluginManager`, where we also can unregister and find plugins. You should get one using your dependency-injection API, for example:
 
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
@@ -61,6 +61,6 @@ Path directory = Paths.get("plugins");
 pluginManager.load(directory);
 ```
 
-If we compile `MyPlugin` and put it inside `plugins` at the moment of running the code above, it should print *MyPlugin loaded.* to the console, meaning that it succeeded loading.
+If we compile `MyPlugin` and put the JAR inside `plugins`, it should print *MyPlugin loaded.* to the console, meaning that it succeeded loading.
 
 Finally, to unload all the plugins we can simply run `pluginManager.unload();`.
