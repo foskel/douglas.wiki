@@ -19,7 +19,7 @@ public final class MyPlugin extends AbstractPlugin {
     private static URL resourceAsURL;
 
     @Resource(value = "test.txt", converter = "wrapURL")
-    private URLContainer mappedURLResource;
+    private URL mappedURLResource;
 
     @Resource(value = "test.txt", converter = "wrapInputStream")
     private InputStream mappedInputStreamResource;
