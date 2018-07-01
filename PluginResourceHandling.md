@@ -19,10 +19,10 @@ public final class MyPlugin extends AbstractPlugin {
     private static URL resourceAsURL;
 
     @Resource(value = "test.txt", converter = "wrapURL")
-    private URL mappedURLResource;
+    private URLContainer mappedURLResource;
 
     @Resource(value = "test.txt", converter = "wrapInputStream")
-    private InputStream mappedInputStreamResource;
+    private InputStreamContainer mappedInputStreamResource;
 
     @Override
     public void load() {
