@@ -40,9 +40,7 @@ PluginManager pluginManager = Douglas.newPluginManager();
 You must specify a directory for the plugin files to be. We'll use `plugins` for now:
 
 ```java
-Path directory = Paths.get("plugins");
-
-pluginManager.load(directory);
+pluginManager.load(Paths.get("plugins"));
 ```
 
-Finally, to unload all the plugins we can simply run `pluginManager.unload();`.
+Finally, to unload all the plugins we call `pluginManager.unload();`.
