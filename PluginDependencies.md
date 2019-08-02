@@ -25,4 +25,4 @@ public final class MyPlugin extends AbstractPlugin {
     public void unload() {}
 }
 ```
-If a dependency is missing, an `UnsatisfiedDependencyException` will be thrown when loading the dependent plugin
+If a dependency is missing, an `UnsatisfiedDependencyException` will be thrown.
