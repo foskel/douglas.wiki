@@ -29,7 +29,7 @@ public final class MyPluginClass extends AbstractPlugin  {
     public void unload() {}
 }
 ```
-We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins. You should get one using your dependency-injection API, e.g.:
+We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins; we should get one using our dependency-injection API; e.g.:
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
 import javax.inject.Inject;
@@ -43,7 +43,7 @@ public class PluginLoadingEnvironment {
     }
 }
 ```
-Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded
+Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded:
 ```java
 pluginManager.load(Paths.get("myPlugins"));
 ```
