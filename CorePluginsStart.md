@@ -1,5 +1,5 @@
 # Getting Started
-We load extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
+Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
 ```xml
 <plugin>
     <main>myorganization.myplugin.MyPluginClass</main>
@@ -12,7 +12,7 @@ We load extensions through JAR files. All the information about them is located 
     </descriptor>
 </plugin>
 ```
-To create a functional extension, you also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
+We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`; for example:
 ```java
 package myorganization.myplugin;
 
@@ -27,12 +27,12 @@ public final class MyPluginClass extends AbstractPlugin  {
     public void unload() {}
 }
 ```
-You can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins. The standard way of creating one is the following:
+We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins; the standard way of creating one is by using `Douglas.newPluginManager()`:
 ```java
 PluginManager pluginManager = Douglas.newPluginManager();
 ```
-You must specify a directory for the plugin files to be. We'll use `plugins` for now:
+Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded:
 ```java
-pluginManager.load(Paths.get("plugins"));
+pluginManager.load(Paths.get("myPlugins"));
 ```
 Finally, to unload all the plugins we call `pluginManager.unload();`.
