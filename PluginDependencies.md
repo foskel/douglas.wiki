@@ -1,5 +1,5 @@
 # Plugin Dependencies
-To declare a dependency on a plugin, a `dependency` entry must be present in its manifest:
+To declare a dependency on a plugin, its manifest should contain the corresponding `dependency` element; for example:
 ```xml
     <dependencies>
         <dependency>
@@ -10,7 +10,7 @@ To declare a dependency on a plugin, a `dependency` entry must be present in its
         </dependency>
     </dependencies>
 ```
-You can retrieve the loaded instance of `MyPluginDependency` by using the `find` method of your plugin's `DependencySystem` (supplied by calling `this.getDependencySystem()` on your plugin's main class):
+You can retrieve the loaded instance of `MyPluginDependency` by using the `find` method of your plugin's `DependencySystem` (supplied by calling `this.getDependencySystem()` on its main class); e.g.:
 ```java
 public final class MyPlugin extends AbstractPlugin {
     private MyPluginDependency dependency;
