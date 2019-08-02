@@ -52,7 +52,6 @@ public class PluginLoadingEnvironment {
 ```
 Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded
 ```java
-Path myPluginsContainingDirectory = Paths.get("plugins");
-pluginManager.load(myPluginsContainingDirectory);
+pluginManager.load(Paths.get("myPlugins"));
 ```
 Finally, to unload all the plugins we call `pluginManager.unload();`.
