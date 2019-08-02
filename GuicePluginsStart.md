@@ -1,10 +1,10 @@
 # Getting Started
 
-First, we need to create a Guice `Injector`. We'll include two Guice `Module`s: `PluginsModule` and `DouglasModulesModule`. The former provides bindings for the plugin system and the latter for the module system.
+First, we need to create a Guice `Injector`. We'll include two Guice `Module`s: `PluginsModule` and `DouglasModulesModule`; both provide bindings, the former for the plugin system and the latter for the module system:
 ```java
 Injector injector = Guice.createInjector(new PluginsModule(), new DouglasModulesModule());
 ```
-Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
+Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
 ```xml
 <plugin>
     <main>myorganization.myplugin.MyPluginClass</main>
@@ -17,7 +17,7 @@ Douglas loads extensions through JAR files. All the information about them is lo
     </descriptor>
 </plugin>
 ```
-We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
+We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`; e.g.:
 ```java
 package myorganization.myplugin;
 
@@ -26,17 +26,13 @@ import com.github.foskel.douglas.plugin.AbstractPlugin;
 public final class MyPluginClass extends AbstractPlugin  {
 
     @Override
-    public void load() {
-        System.out.println(this.getClass().getSimpleName() + " loaded.");
-    }
+    public void load() {}
 
     @Override
-    public void unload() {
-        System.out.println(this.getClass().getSimpleName() + " unloaded.");
-    }
+    public void unload() {}
 }
 ```
-We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins. We'll get one by `@Inject`ing it:
+We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins; we'll get one by `@Inject`ing it:
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
 import javax.inject.Inject;
@@ -50,7 +46,7 @@ public class PluginLoadingEnvironment {
     }
 }
 ```
-Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded
+Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded:
 ```java
 pluginManager.load(Paths.get("myPlugins"));
 ```
