@@ -1,3 +1,4 @@
+* [Integration](https://github.com/foskel/douglas/wiki/Integration)
 * User's Guide
    * [douglas-core](https://github.com/foskel/douglas/tree/master/douglas-core)
       * [Getting Started](https://github.com/foskel/douglas/wiki/CorePluginsStart)
@@ -13,5 +14,4 @@
       * [Introduction](https://github.com/foskel/douglas/wiki/ModulesStart)
       * [Dependencies](https://github.com/foskel/douglas/wiki/ModuleDependencies)
       * [I/O](https://github.com/foskel/douglas/wiki/ModuleIO)
-* [Integration](https://github.com/foskel/douglas/wiki/Integration)
       
