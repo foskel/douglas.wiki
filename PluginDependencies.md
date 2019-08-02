@@ -1,6 +1,5 @@
 # Plugin Dependencies
 To declare a dependency on a plugin, you must add it to it's manifest
-
 ```xml
     <dependencies>
         <dependency>
@@ -11,9 +10,7 @@ To declare a dependency on a plugin, you must add it to it's manifest
         </dependency>
     </dependencies>
 ```
-
-You can retrieve an instance of a dependency's main class by using your plugin's `DependencySystem`. For example, if you want to get `MyPluginDependency`:
-
+You can retrieve the loaded instance of `MyPluginDependency` by using the `find` method of your plugin's `DependencySystem` (supplied by calling `this.getDependencySystem()` on your plugin's main class):
 ```java
 public final class MyPlugin extends AbstractPlugin {
     private MyPluginDependency dependency;
@@ -21,9 +18,7 @@ public final class MyPlugin extends AbstractPlugin {
     @Override
     public void load() {
         dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", "0.1.0");
-        // You can also leave version null or use "<latest>" for retrieving the most up-to-date MyPluginDependency
         dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", "<latest>");
-        dependency = this.getDependencySystem().find("myorganization", "mydependency", "MyPluginDependency", null);
     }
 
     @Override
@@ -31,5 +26,4 @@ public final class MyPlugin extends AbstractPlugin {
     }
 }
 ```
-
-If a dependency is missing, an `UnsatisfiedDependencyException` will be thrown at startup.
+If a dependency is missing, an `UnsatisfiedDependencyException` will be thrown when loading the dependent plugin
