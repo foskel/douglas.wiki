@@ -1,5 +1,5 @@
 # Getting Started
-In Douglas, we load extensions through JAR files. All the information about them is located inside a *manifest* file, which regularly is inside `META-INF/plugin.xml`. The manifest contains essential information, like the main class location, and descriptor information. It should look like this:
+We load extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
 
 ```xml
 <plugin>
@@ -24,31 +24,25 @@ import com.github.foskel.douglas.plugin.AbstractPlugin;
 public final class MyPluginClass extends AbstractPlugin  {
 
     @Override
-    public void load() {
-        System.out.println(this.getClass().getSimpleName() + " loaded.");
-    }
+    public void load() {}
 
     @Override
-    public void unload() {
-        System.out.println(this.getClass().getSimpleName() + " unloaded.");
-    }
+    public void unload() {}
 }
 ```
 
-That's it! Now `MyPlugin` is fully functional. You can load your plugins using a `PluginManager`, where we also can unregister and find plugins. The standard way of creating one is the following:
+Now `MyPlugin` is fully functional. You can load it using a `PluginManager`, which can also unregister and find other plugins. The standard way of creating one is the following:
 
 ```java
 PluginManager pluginManager = Douglas.newPluginManager();
 ```
 
-You have to specify a directory in where the plugin JAR files will be, we will be using `plugins` as one:
+You must specify a directory for the plugin files to be. We'll use `plugins` for now:
 
 ```java
 Path directory = Paths.get("plugins");
 
 pluginManager.load(directory);
 ```
-
-If we compile `MyPlugin` and put the JAR inside `plugins`, it should print *MyPlugin loaded.* to the console, meaning that it succeeded loading.
 
 Finally, to unload all the plugins we can simply run `pluginManager.unload();`.
