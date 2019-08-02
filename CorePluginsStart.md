@@ -31,7 +31,7 @@ public final class MyPluginClass extends AbstractPlugin  {
 }
 ```
 
-Now `MyPlugin` is fully functional. You can load it using a `PluginManager`, which can also unregister and find other plugins. The standard way of creating one is the following:
+You can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins. The standard way of creating one is the following:
 
 ```java
 PluginManager pluginManager = Douglas.newPluginManager();
