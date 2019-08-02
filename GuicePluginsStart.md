@@ -17,7 +17,7 @@ Douglas loads extensions through JAR files. All the information about them is lo
     </descriptor>
 </plugin>
 ```
-We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`; e.g.:
+We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`:
 ```java
 package myorganization.myplugin;
 
