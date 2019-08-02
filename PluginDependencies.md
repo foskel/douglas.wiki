@@ -1,5 +1,5 @@
 # Plugin Dependencies
-To declare a dependency on a plugin, you must add it to it's manifest
+To declare a dependency on a plugin, a `dependency` entry must be present in its manifest:
 ```xml
     <dependencies>
         <dependency>
@@ -22,8 +22,7 @@ public final class MyPlugin extends AbstractPlugin {
     }
 
     @Override
-    public void unload() {
-    }
+    public void unload() {}
 }
 ```
 If a dependency is missing, an `UnsatisfiedDependencyException` will be thrown when loading the dependent plugin
