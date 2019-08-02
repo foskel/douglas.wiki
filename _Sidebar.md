@@ -1,4 +1,4 @@
-* [Integration](https://github.com/foskel/douglas/wiki/Integration)
+* [Home](https://github.com/foskel/douglas/wiki/Home)
 * User's Guide
    * [douglas-core](https://github.com/foskel/douglas/tree/master/douglas-core)
       * [Getting Started](https://github.com/foskel/douglas/wiki/CorePluginsStart)
