@@ -1,7 +1,7 @@
 # Getting Started
 **NOTE**: Since this implementation of Douglas only uses JSR-300 annotations and doesn't target any dependency-injection API, you will have to setup the bindings on your own.
 
-Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
+Douglas loads extensions through JAR files. All the information about an extension is located in a *manifest* file, regularly `<jar file>/META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
 ```xml
 <plugin>
     <main>myorganization.myplugin.MyPluginClass</main>
