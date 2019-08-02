@@ -1,12 +1,10 @@
 # Getting Started
-First, we need to create a Guice `Injector`. We have two Guice `Module`s: `PluginsModule` and `DouglasModulesModule`. The first provides bindings for the plugin system and the latter for the module system.
 
+First, we need to create a Guice `Injector`. We'll include two Guice `Module`s: `PluginsModule` and `DouglasModulesModule`. The former provides bindings for the plugin system and the latter for the module system.
 ```java
 Injector injector = Guice.createInjector(new PluginsModule(), new DouglasModulesModule());
 ```
-
-In Douglas, we load extensions through JAR files. All the information about them is located inside a *manifest* file, which regularly is inside `META-INF/plugin.xml`. The manifest contains essential information, like the main class location, and descriptor information. It should look like this:
-
+Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
 ```xml
 <plugin>
     <main>myorganization.myplugin.MyPluginClass</main>
@@ -19,9 +17,7 @@ In Douglas, we load extensions through JAR files. All the information about them
     </descriptor>
 </plugin>
 ```
-
-To create a functional extension, you also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
-
+We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
 ```java
 package myorganization.myplugin;
 
@@ -40,9 +36,7 @@ public final class MyPluginClass extends AbstractPlugin  {
     }
 }
 ```
-
-That's it! Now `MyPlugin` is fully functional. You can load your plugins using a `PluginManager`, where we also can unregister and find plugins. You can get one by `@Inject`ing it:
-
+We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins. We'll get one by `@Inject`ing it:
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
 import javax.inject.Inject;
@@ -56,15 +50,9 @@ public class PluginLoadingEnvironment {
     }
 }
 ```
-
-You will have to specify a directory in where the plugin JAR files will be, we will be using `plugins` as one:
-
+Now, `MyPlugin` and other plugins inside `myPlugins` will be loaded
 ```java
-Path directory = Paths.get("plugins");
-
-pluginManager.load(directory);
+Path myPluginsContainingDirectory = Paths.get("plugins");
+pluginManager.load(myPluginsContainingDirectory);
 ```
-
-If we compile `MyPlugin` and put the JAR inside `plugins`, it should print *MyPlugin loaded.* to the console, meaning that it succeeded loading.
-
-Finally, to unload all the plugins we can simply run `pluginManager.unload();`.
+Finally, to unload all the plugins we call `pluginManager.unload();`.
