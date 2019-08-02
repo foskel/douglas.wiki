@@ -3,7 +3,7 @@ First, we need to create a `DaggerSystemComponent`:
 ```java
 SystemComponent systemComponent = DaggerSystemComponent.create();
 ```
-Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
+Douglas loads extensions through JAR files. All the information about an extension is located in a *manifest* file, regularly `<jar file>/META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
 
 ```xml
 <plugin>
