@@ -1,7 +1,7 @@
 # Getting Started
 **NOTE**: Since this implementation of Douglas only uses JSR-300 annotations and doesn't target any dependency-injection API, you will have to setup the bindings on your own.
 
-Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class. It should look like this:
+Douglas loads extensions through JAR files. All the information about them is located in a *manifest* file, regularly `META-INF/plugin.xml`, which contains essential information like the location of the main class; it should look like this:
 ```xml
 <plugin>
     <main>myorganization.myplugin.MyPluginClass</main>
@@ -14,7 +14,7 @@ Douglas loads extensions through JAR files. All the information about them is lo
     </descriptor>
 </plugin>
 ```
-We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`
+We also need `myorganization.myplugin.MyPluginClass` to implement the plugin model interface, `Plugin`; e.g.:
 ```java
 package myorganization.myplugin;
 
@@ -29,7 +29,7 @@ public final class MyPluginClass extends AbstractPlugin  {
     public void unload() {}
 }
 ```
-We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins; we should get one using our dependency-injection API; e.g.:
+We can load `MyPlugin` using a `PluginManager`, which can also unregister and find other plugins; we should get one using our dependency-injection API; for example:
 ```java
 import com.github.foskel.douglas.plugin.PluginManager;
 import javax.inject.Inject;
